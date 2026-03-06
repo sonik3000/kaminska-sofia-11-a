@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Вивчення мов</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#3b5998;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+nav{
+background:#4a69bd;
+}
+
+nav ul{
+list-style:none;
+margin:0;
+padding:0;
+display:flex;
+}
+
+nav ul li{
+position:relative;
+}
+
+nav ul li a{
+display:block;
+padding:15px 20px;
+color:white;
+text-decoration:none;
+}
+
+nav ul li:hover{
+background:#3b5998;
+}
+
+.dropdown{
+display:none;
+position:absolute;
+background:#4a69bd;
+top:100%;
+left:0;
+min-width:200px;
+}
+
+.dropdown a{
+padding:10px;
+}
+
+nav ul li:hover .dropdown{
+display:block;
+}
+
+section{
+padding:40px;
+display:none;
+}
+
+section:target{
+display:block;
+}
+
+#home{
+display:block;
+}
+
+img{
+width:420px;
+border-radius:10px;
+margin-top:20px;
+}
+
+footer{
+background:#3b5998;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Сайт для вивчення мов</h1>
+</header>
+
+<nav>
+<ul>
+
+<li><a href="#home">Головна сторінка</a></li>
+
+<li>
+<a href="#">Мова</a>
+<div class="dropdown">
+<a href="#practice">Практика</a>
+<a href="#materials">Матеріали</a>
+</div>
+</li>
+
+<li>
+<a href="#">Рівень мови</a>
+<div class="dropdown">
+<a href="#teachers">Викладачі</a>
+<a href="#tutor">Запис до репетитора</a>
+</div>
+</li>
+
+</ul>
+</nav>
+
+<section id="home">
+<h2>Головна сторінка</h2>
+<p>Цей сайт допомагає вивчати іноземні мови. Тут ви знайдете матеріали, практичні вправи та можливість записатися до репетитора.</p>
+
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b">
+</section>
+
+<section id="practice">
+<h2>Практика</h2>
+<p>Практикуйте мову за допомогою діалогів, вправ та розмовних клубів.</p>
+
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+</section>
+
+<section id="materials">
+<h2>Матеріали</h2>
+<p>У цьому розділі є книги, статті, відео та вправи для кращого вивчення мов.</p>
+
+<img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d">
+</section>
+
+<section id="teachers">
+<h2>Викладачі</h2>
+<p>Наші викладачі мають великий досвід навчання іноземним мовам.</p>
+
+<img src="https://images.unsplash.com/photo-1588072432836-e10032774350">
+</section>
+
+<section id="tutor">
+<h2>Запис до репетитора</h2>
+<p>Ви можете записатися на індивідуальне заняття з викладачем.</p>
+
+<img src="https://images.unsplash.com/photo-1606326608606-aa0b62935f2b">
+</section>
+
+<footer>
+<p>© 2026 Вивчення мов</p>
+</footer>
+
+</body>
+</html>
